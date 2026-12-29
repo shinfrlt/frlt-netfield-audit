@@ -1,1 +1,36 @@
 
+{
+  "schema_version": "1.0",
+  "framework": "frlt-netfield",
+  "groups": {
+    "A": {
+      "label": "Group A",
+      "axioms": ["M1", "M2", "M3", "M4"]
+    },
+    "B": {
+      "label": "Group B",
+      "axioms": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "3.9", "3.10"]
+    }
+  },
+  "axioms": [
+    { "id": "M1", "group": "A", "title": "Model Foundation M1" },
+    { "id": "M2", "group": "A", "title": "Model Foundation M2" },
+    { "id": "M3", "group": "A", "title": "Model Foundation M3" },
+    { "id": "M4", "group": "A", "title": "Model Foundation M4" },
+    { "id": "3.1", "group": "B", "title": "Axiom 3.1" },
+    { "id": "3.2", "group": "B", "title": "Axiom 3.2" },
+    { "id": "3.3", "group": "B", "title": "Axiom 3.3", "parallel_with": "3.4" },
+    { "id": "3.4", "group": "B", "title": "Axiom 3.4", "parallel_with": "3.3" },
+    { "id": "3.5", "group": "B", "title": "Axiom 3.5" },
+    { "id": "3.6", "group": "B", "title": "Axiom 3.6" },
+    { "id": "3.7", "group": "B", "title": "Axiom 3.7" },
+    { "id": "3.8", "group": "B", "title": "Axiom 3.8", "max_n": 4 },
+    { "id": "3.9", "group": "B", "title": "Axiom 3.9" },
+    {
+      "id": "3.10",
+      "group": "B",
+      "title": "Axiom 3.10",
+      "boundary": ["3.1", "3.9"]
+    }
+  ]
+}
