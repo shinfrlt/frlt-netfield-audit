@@ -6,7 +6,10 @@
   "description": "<p>Short report and single-source-of-truth (SSOT) audit specification for the FRLT and Net Field framework, covering 14 axioms (4 Group-A axioms M1-M4 and 10 Group-B axioms 3.1-3.10), parallel pair 3.3/3.4, truncation at n &le; 4 in axiom 3.8, and boundary set {3.1, 3.9} in axiom 3.10.</p>",
   "creators": [
     {
-      "name": "Independent Researcher"
+      "name": "Shin Tamaki",
+      "orcid": "0009-0005-5910-9187"
+    }
+  ],
     }
   ],
   "keywords": [
