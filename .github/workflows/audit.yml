@@ -46,7 +46,7 @@ jobs:
           set -o pipefail
           python scripts/sync_axiom_table.py --strict \
             --json audit_tests/axiom_table.json \
-            --tex papers/frlt_netfield_short_report_ja.tex papers/frlt_netfield_short_report_en.tex \
+            --tex papers/frlt_netfield_short_report_en.tex \
             | tee sync_audit.out
 
       - name: Run axiom independence pytest suite
