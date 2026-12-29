@@ -1,7 +1,11 @@
-
 {
   "schema_version": "1.0",
   "framework": "frlt-netfield",
+  "counts": {
+    "total": 14,
+    "group_a": 4,
+    "group_b": 10
+  },
   "groups": {
     "A": {
       "label": "Group A",
